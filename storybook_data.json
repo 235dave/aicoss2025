@@ -1,0 +1,27 @@
+[
+    {
+        "scene_number": 1,
+        "image_prompt_en": "A spectral figure of King Hamlet standing on the battlements of Elsinore Castle at dusk, shrouded in misty fog, beckoning his son with an ethereal glow; cinematic shot, dramatic lighting, masterpiece",
+        "local_image_path": "./generated_images\\ComfyUI_00064_.png"
+    },
+    {
+        "scene_number": 2,
+        "image_prompt_en": "A brooding Hamlet sitting on a stone wall, surrounded by dark misty fog, contemplating existential crisis, style: moody Renaissance art, atmospheric lighting, close-up shot, quality: highly detailed, dramatic, hauntingly beautiful",
+        "local_image_path": "./generated_images\\ComfyUI_00065_.png"
+    },
+    {
+        "scene_number": 3,
+        "image_prompt_en": "A royal court, dramatic lighting, cinematic shot: A lavish throne room with a king's chair at center stage, lit by a warm, golden glow; the king, Claudius, stands up from his seat, his face contorted in panic, as he cries out 'Give me some light! Away!' amidst a flurry of fluttering courtiers and guards, highly detailed, sharp focus, vibrant, hyperrealistic",
+        "local_image_path": "./generated_images\\ComfyUI_00067_.png"
+    },
+    {
+        "scene_number": 4,
+        "image_prompt_en": "A dramatic, cinematic shot of Hamlet holding a bloody foil and cup, with a backdrop of a darkened throne room, lit by a single flickering candle, in a style reminiscent of Caravaggio's chiaroscuro, with masterful lighting, highly detailed textures, and a sense of intense drama.",
+        "local_image_path": "./generated_images\\ComfyUI_00068_.png"
+    },
+    {
+        "scene_number": 5,
+        "image_prompt_en": "A dying Hamlet grasping Horatio's arm, tears streaming down his face as he whispers 'The rest is silence', in a moody, atmospheric style reminiscent of Renaissance-era oil paintings, with soft focus and muted colors to convey the somber mood.",
+        "local_image_path": "./generated_images\\ComfyUI_00069_.png"
+    }
+]

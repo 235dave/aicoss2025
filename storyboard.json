@@ -1,0 +1,24 @@
+{
+    "scenes": [
+        {
+            "scene_number": 1,
+            "description": "The ghost of Hamlet's father appears on the ramparts of Elsinore Castle, beckoning his son. When Hamlet follows, the ghost reveals that he was murdered by his own brother, Claudius, who now wears his crown and has married his queen. The ghost demands that Hamlet avenge his death, and Hamlet, filled with rage and sorrow, pledges to do so."
+        },
+        {
+            "scene_number": 2,
+            "description": "Plagued by doubt and indecision, Hamlet descends into a state of deep melancholy. He reflects on the burden of existence and the fear of the unknown after death. 'To be, or not to be: that is the question,' he ponders, considering whether it is nobler to endure life's hardships or to end them through suicide, only to be held back by the fear of what dreams may come in the sleep of death."
+        },
+        {
+            "scene_number": 3,
+            "description": "To confirm the ghost's story, Hamlet commissions a traveling troupe of actors to perform a play, 'The Murder of Gonzago,' which reenacts the murder as described by the ghost. As the play's climax unfolds, Claudius's reaction proves his guilt. He rises in a panic, crying, 'Give me some light! Away!' and rushes from the room. Hamlet rejoices, his suspicions confirmed."
+        },
+        {
+            "scene_number": 4,
+            "description": "The play's revelations lead to a tragic cascade of events. A duel is arranged between Hamlet and Laertes, a duel secretly rigged with a poisoned foil and a poisoned cup of wine. In the heat of the fight, both men are wounded by the poisoned blade. Hamlet's mother, the queen, drinks from the poisoned cup by mistake and dies. When Laertes reveals the plot, Hamlet stabs Claudius with the same poisoned foil and forces him to drink the rest of the poisoned wine, crying, 'Here, thou incestuous, murd'rous, damned Dane!'"
+        },
+        {
+            "scene_number": 5,
+            "description": "As death overtakes him, Hamlet turns to his loyal friend Horatio, begging him to stay alive and tell his tragic story to the world. His final words are, 'The rest is silence.' With his death, the royal line is extinguished, leaving the kingdom to a foreign prince and concluding the tale of a prince's tragic quest for revenge."
+        }
+    ]
+}
